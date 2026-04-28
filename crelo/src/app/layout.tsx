@@ -7,11 +7,6 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Crelo – Mini Escrow",
   description: "Simple escrow MiniApp for short-form content creators and freelancers.",
-  icons: {
-    icon: "/crelo-logo.png",
-    shortcut: "/crelo-logo.png",
-    apple: "/crelo-logo.png",
-  },
 };
 
 export default function RootLayout({

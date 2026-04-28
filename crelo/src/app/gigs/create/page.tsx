@@ -50,7 +50,7 @@ export default function CreateGigPage() {
           <textarea
             value={description}
             onChange={(event) => setDescription(event.target.value)}
-            placeholder="Explain what you need in simple words (style, platform, and final result)."
+            placeholder="Explain expected result, target platform, and visual style."
             rows={4}
             className="pill-input resize-none"
           />
@@ -79,7 +79,7 @@ export default function CreateGigPage() {
           <p className={`text-sm font-semibold ${referenceAttached ? "text-celo" : "text-zinc-600"}`}>
             {referenceAttached ? "Reference Attached" : "Upload Reference / Brief"}
           </p>
-          <p className="mt-1 text-xs text-zinc-400">Add sample video/image so freelancer understands your style</p>
+          <p className="mt-1 text-xs text-zinc-400">Tap to simulate upload</p>
         </button>
 
         {referenceAttached ? (

@@ -24,7 +24,7 @@ export default function SubmitWorkPage({ params }: { params: { id: string } }) {
             </svg>
           </div>
           <h1 className="text-xl font-semibold text-zinc-900">Work Submitted</h1>
-          <p className="mt-2 text-sm text-zinc-500">Work sent. Creator will review first, then payment is released automatically.</p>
+          <p className="mt-2 text-sm text-zinc-500">Submission sent to creator review. Escrow waits for approval.</p>
           <PrimaryButton className="mt-5" onClick={() => setSubmitted(false)}>
             Submit More Work
           </PrimaryButton>
@@ -43,7 +43,7 @@ export default function SubmitWorkPage({ params }: { params: { id: string } }) {
       <section className="card mb-4 p-4 animate-fade-in">
         <div className={`w-full rounded-2xl border-2 border-dashed p-5 transition ${uploadType ? "border-celo bg-emerald-50" : "border-emerald-200 bg-zinc-50"}`}>
           <h2 className="text-base font-semibold text-zinc-900">Upload Final Work</h2>
-          <p className="mt-1 text-xs text-zinc-500">Upload video or image in one tap</p>
+          <p className="mt-1 text-xs text-zinc-500">Video or image file</p>
 
           <div className="mt-4 flex items-center justify-center gap-3">
             {(["video", "image"] as const).map((type) => (
@@ -70,7 +70,7 @@ export default function SubmitWorkPage({ params }: { params: { id: string } }) {
       ) : null}
 
       <section className="card space-y-3 p-4 animate-fade-in">
-        <FormField label="Message to Creator (optional)" hint="You can explain what was done, revisions, or delivery notes.">
+        <FormField label="Message to Creator (optional)" hint="This note appears in the escrow timeline.">
           <textarea
             value={message}
             onChange={(event) => setMessage(event.target.value)}

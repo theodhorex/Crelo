@@ -1,10 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import BottomNav from "@/components/BottomNav";
-import EscrowTimeline from "@/components/EscrowTimeline";
 import GigCard from "@/components/GigCard";
 import { activeGigs, availableGigs } from "@/data/gigs";
 
@@ -29,17 +27,10 @@ export default function HomePage() {
       <header className="card mb-5 p-4 animate-fade-in">
         <div className="mb-4 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <Image
-              src="/crelo-logo.png"
-              alt="Crelo Logo"
-              width={36}
-              height={36}
-              className="size-9 rounded-xl object-cover"
-              priority
-            />
+            <span className="grid size-9 place-items-center rounded-full bg-celo text-sm font-bold text-white">C</span>
             <div>
               <p className="text-lg font-semibold tracking-tight text-zinc-900">Crelo</p>
-              <p className="text-[11px] text-zinc-500">Safe payments for creator gigs</p>
+              <p className="text-[11px] text-zinc-500">Simple Escrow for Creators</p>
             </div>
           </div>
 
@@ -63,15 +54,11 @@ export default function HomePage() {
         </div>
 
         <div className="rounded-2xl bg-gradient-to-r from-emerald-50 to-zinc-50 p-3">
-          <p className="text-[11px] uppercase tracking-wide text-zinc-500">Money protected in Crelo</p>
+          <p className="text-[11px] uppercase tracking-wide text-zinc-500">Escrow pool</p>
           <div className="mt-1 flex items-end justify-between">
             <p className="text-xl font-semibold tracking-tight text-zinc-900">$1,245.00</p>
-            <span className="rounded-full bg-white px-2.5 py-1 text-[11px] font-medium text-celo">4 jobs protected</span>
+            <span className="rounded-full bg-white px-2.5 py-1 text-[11px] font-medium text-celo">+4 active releases</span>
           </div>
-        </div>
-
-        <div className="mt-3">
-          <EscrowTimeline />
         </div>
       </header>
 
