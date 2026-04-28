@@ -1,4 +1,4 @@
-# Crelo
+# Crelo MiniApp
 
 ![Crelo Logo](public/crelo-logo.png)
 
